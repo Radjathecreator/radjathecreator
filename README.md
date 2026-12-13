@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Radja | 🚀 Aspiring Full Stack Data & Artificial Intelligence Engineer
+# 👋 Hi, I'm Radja | Aspiring Full Stack Data & Artificial Intelligence Engineer 🚀 
 
 Building end-to-end AI solutions and scalable data pipelines to drive real business impact.
 
