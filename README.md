@@ -1,7 +1,16 @@
-# 👋 Hi, I'm Radja | Aspiring Full Stack Data & Artificial Intelligence Engineer 🚀 
+### Hey, I'm Radja 👋
 
-Building end-to-end AI solutions and scalable data pipelines to drive real business impact.
+**Data Analyst** based in France.
 
-How to Reach Me :
-* **LinkedIn:** [Radja KURNIAWAN](https://linkedin.com/in/radjakurniawan)
-* **Email:** pro.rkurniawan@gmail.com
+I turn messy data into answers that business teams can use.
+
+I work mostly with SQL, BigQuery, Power BI and Python, and I'm growing into analytics engineering, data engineering and AI.
+
+#### What I care about
+
+- Starting from the business question, not the tool
+- Checking the data before trusting it
+- Explaining results in plain words
+- Being honest about what the data can't say
+
+[Portfolio](https://radja-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/radjakurniawan)
