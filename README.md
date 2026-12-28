@@ -1,6 +1,6 @@
 ### Hey, I'm Radja 👋
 
-**Data Analyst** based in France.
+**Data Analyst** based in Paris, France.
 
 I turn messy data into answers that business teams can use.
 
